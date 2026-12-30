@@ -1,0 +1,8 @@
+{
+  "name": "南平鹿场sdf-1230",
+  "description": "南平鹿场sdf-1230 更新",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
